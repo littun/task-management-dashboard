@@ -60,9 +60,16 @@ The optimized files will be generated in the `dist` folder.
 
 ## Deployment
 
-This app can be deployed anywhere that hosts static files (Vercel, Netlify, GitHub Pages).
+You can deploy this static site to:
 
-*(Deployment Live URL here)*
+- **Vercel**: Run `npm run build` then `vercel --prod` or connect the repository on the Vercel dashboard.
+- **Netlify**: Drag the `dist` folder onto Netlify Drop, or connect the repo and set the build command `npm run build` and publish directory `dist`.
+- **GitHub Pages**: Push the `dist` folder to the `gh-pages` branch (e.g., using `npm run build && npx gh-pages -d dist`).
+
+After deployment, replace the placeholder below with your live URL:
+
+🔗 **Live URL:** [https://dist-tawny-six-28.vercel.app](https://dist-tawny-six-28.vercel.app)
+
 
 ---
 *Built with ❤️ for better productivity.*
